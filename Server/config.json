@@ -1,0 +1,8 @@
+{
+  "model_name": "microsoft/resnet-50",
+  "confidence_threshold": 0.6,
+  "server_host": "0.0.0.0",
+  "server_port": 5000,
+  "save_images": true,
+  "image_save_folder": "received_images"
+}
